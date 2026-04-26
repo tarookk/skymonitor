@@ -1,0 +1,11 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- الخلفية -->
+    <item android:drawable="@android:color/white" />
+
+    <!-- الصورة الخاصة بك -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/borg_morakaba" />
+    </item>
+</layer-list>
