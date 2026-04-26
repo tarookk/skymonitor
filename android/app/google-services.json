@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676275651044",
+    "project_id": "sky-monitor-70a43",
+    "storage_bucket": "sky-monitor-70a43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676275651044:android:05e66ea39c5b9e47e5c7f1",
+        "android_client_info": {
+          "package_name": "com.example.camaerapp_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoUX55Q6dcuq9RAnLmscw8-MDe3ikTqpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

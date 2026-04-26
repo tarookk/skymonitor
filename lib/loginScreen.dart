@@ -131,7 +131,8 @@ class _LoginScreenState extends State<LoginScreen> {
                             _buildTextField(
                               controller: usernameController,
                               hint: "اسم المستخدم",
-                              icon: Icons.person_outline,
+                              icon: Icons.person_outline
+                    
                             ),
                             const SizedBox(height: 20),
                             _buildTextField(
